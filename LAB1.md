@@ -10,8 +10,7 @@ location can be shared with friends and group.
 ### Question 2
 Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
-### ANSWER![BOARD](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/board.PNG)!
-
+### ANSWER![BOARD](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/board.PNG)
 
 [LIST OF ISSUES](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/list%20of%20issues.PNG)
 
