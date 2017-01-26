@@ -15,7 +15,6 @@ the analytics graph.
 
 [LIST OF ISSUES](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/list%20of%20issues.PNG)
 
-
 ![MILESTONES](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/milestones.PNG)
 
 
