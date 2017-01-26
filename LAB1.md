@@ -13,7 +13,7 @@ the analytics graph.
 ### ANSWER![BOARD](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/board.PNG)
 
 
-![MILESTONES](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/milestones.PNG)
+![LIST OF ISSUES](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/list%20of%20issues.PNG)
 
 
 ![MILESTONE 1 GRAPH](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Documentation/LAB%201/milestone1%20graph.PNG)
