@@ -1,21 +1,21 @@
 ### 1.Create Wireframes and a web application with at least 3 pages
-![Login](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/login%20creately.PNG)
-![Registration](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/CREATLY%20REGISTRATION.PNG)
-![Home](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/home%20creately.PNG)
+![login webroot](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/login%20final.PNG)
+![register](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/register%20final.PNG)
+![home webroot](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/home%20final.PNG)
 
 
 ### 2.Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page.
-![signin](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/signin.PNG)
-![Registration](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/registratio.PNG)
-
+![login](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/login%20final%20di.PNG)
+![register](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/register%20final%20di.PNG)
 
 ### Register: Should have a form to take basic information from the user.
-![REGISTRATION DETAILS](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/registration%20fields.PNG)
+![register fields](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/regi%20fild%20fi.PNG)
 
 ### Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Locationshould autocompletefeaturefor input.
-![home main](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/home.PNG)
+![home](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/home.PNG)
+#### After getting weather of those 2 cities
+![weather](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/direction%20fi.PNG)
 
 ### Code Quality: Check the quality of your code usingJavaScript Code Quality ToolJSLint http://www.jslint.com/
-![jslint 1](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/jslint1.PNG)
-![jslint 2](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/jslint2.PNG)
-
+![jslint1](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/jslint1.PNG)
+![jslint2](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/Lab%202/Documentation/jslint2.PNG)
