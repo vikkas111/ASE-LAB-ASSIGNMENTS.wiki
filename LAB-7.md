@@ -39,5 +39,4 @@
 ![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%207/DOCUMENTATION/LOCA.png)
 
 # Test cases
-![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%207/DOCUMENTATION/LOCA.png)
-
+![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%207/DOCUMENTATION/Test%20Cases.png)
