@@ -25,11 +25,12 @@
 
 ## register page
 ![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%208/Documentation/sign%20up%20ys.jpg)
-![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%208/Documentation/statistics.png)
 ![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%208/Documentation/regi%20stat.jpg)
 
 ## search result page
 ![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%208/Documentation/result%20ys.jpg)
+![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%208/Documentation/statistics.png)
+
 
 
 # Deployed to android application
