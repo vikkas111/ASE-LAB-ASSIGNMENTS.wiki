@@ -29,3 +29,6 @@
 
 ## My mlab website stored registration details
 ![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%2010/Documentation/mlab.PNG)
+
+# 3.Deploy your application on to Amazon instance
+![](https://github.com/vikkas111/ASE-LAB-ASSIGNMENTS/blob/master/LAB%2010/Documentation/aws.png)
